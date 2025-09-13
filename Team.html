@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARWA ELREIDY - Digital Marketing</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:"Cairo",sans-serif;background:#f9f9f9;color:#333;line-height:1.6;transition:0.3s;}
+header{position:relative;height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;color:white;overflow:hidden;background:#2563eb;transition:0.3s;}
+header video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-1;}
+header h1{font-size:50px;font-weight:bold;color:#fff;text-shadow:0 0 15px rgba(0,0,0,0.7);}
+header h2{font-size:24px;background:rgba(0,0,0,0.5);display:inline-block;padding:6px 15px;border-radius:8px;margin:15px 0;}
+header p{max-width:600px;margin:auto;background:rgba(0,0,0,0.5);color:white;padding:12px;border-radius:10px;font-size:16px;}
+section{padding:50px 15px;max-width:1000px;margin:auto;transition:0.3s;}
+section h3{font-size:28px;margin-bottom:25px;color:#2563eb;border-bottom:2px solid #2563eb;padding-bottom:8px;display:inline-block;}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px;margin-top:25px;}
+.service{background:white;padding:18px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,0.1);transition:0.3s;text-align:right;overflow:hidden;}
+.service:hover{transform:translateY(-6px);box-shadow:0 6px 16px rgba(0,0,0,0.15);}
+.service h4{margin-bottom:8px;color:#2563eb;font: size 18px;px;}
+.service p{font-size:14px;color:#555;}
+.service i{color:#2563eb;margin-left:8px;}
+.service video{width:100%;border-radius:12px;margin-bottom:8px;transition: transform 0.3s ease, box-shadow 0.3s ease;}
+.service:hover video{transform: scale(1.05); box-shadow: 0 8px 20px rgba(0,0,0,0.3);}
+.testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px;margin-top:25px;}
+.testimonial{background:white;padding:18px;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.1);text-align:center;}
+.testimonial img{width:60px;height:60px;border-radius:50%;margin-bottom:8px;}
+footer{background:#2563eb;color:white;text-align:center;padding:15px;margin-top:50px;font-size:14px;transition:0.3s;}
+.whatsapp-btn{position:fixed;bottom:20px;left:20px;width:55px;height:55px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 4px 8px rgba(0,0,0,0.3);cursor:pointer;z-index:1002;text-decoration:none;transition:0.3s;}
+.whatsapp-btn:hover{background:#20b358;transform:scale(1.1);}
+#chatbot{position:fixed;bottom:20px;right:20px;width:280px;max-height:400px;background:white;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.2);display:none;flex-direction:column;overflow:hidden;z-index:1002;}
+#chatbot header{background:#2563eb;color:white;padding:10px;font-size:15px;}
+#chatbot-messages{flex:1;padding:10px;overflow-y:auto;font-size:13px;}
+#chatbot input{border:none;padding:10px;width:100%;border-top:1px solid #ddd;font-size:13px;}
+#chatbot-btn{position:fixed;bottom:90px;right:20px;background:#2563eb;color:white;border:none;padding:10px 14px;border-radius:50%;cursor:pointer;font-size:18px;box-shadow:0 4px 12px rgba(0,0,0,0.3);z-index:1002;}
+.theme-btn{position:fixed;bottom:160px;right:20px;background:#ffcd00;color:#333;border:none;padding:10px 14px;border-radius:10px;cursor:pointer;font-size:16px;box-shadow:0 4px 12px rgba(0,0,0,0.3);z-index:1002;}
+.section-bg-light{background:#f0f6ff;border-top:1px solid #ccc;border-bottom:1px solid #ccc;border-radius:10px;transition:0.3s;}
+body.light-theme{background:#fff;color:#333;}
+body.light-theme header{background:#fff;color:#2563eb;}
+body.light-theme section h3{color:#333;border-color:#333;}
+body.light-theme .service h4{color:#333;}
+body.light-theme footer{background:#333;color:white;}
+body.light-theme .service i{color:#2563eb;}
+body.light-theme #chatbot header{background:#333;color:white;}
+body.light-theme .whatsapp-btn{background:#25d366;color:white;}
+body.light-theme #chatbot-btn{background:#2563eb;color:white;}
+@media (max-width:768px){
+header h1{font-size:38px;}
+header h2{font-size:20px;}
+header p{font-size:14px;}
+.service h4{font-size:16px;}
+.service p{font-size:13px;}
+.testimonial img{width:50px;height:50px;}
+section h3{font-size:24px;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <video autoplay muted loop>
+    <source src="https://www.pexels.com/video/man-working-with-his-laptop-3126361/download/?force=true" type="video/mp4">
+  </video>
+  <div>
+    <h1>ARWA ELREIDY</h1>
+    <h2>Digital Marketing</h2>
+    <p>في ARWA ELREIDY – Digital Marketing، بنقدم حلول متكاملة للتسويق الرقمي بخبرة واحترافية. هدفنا نكبر مشروعك ونوصلك لعملاء أكتر بأسرع وقت وبأقل تكلفة، باستخدام أحدث تقنيات الذكاء الاصطناعي والتسويق الإلكتروني.</p>
+  </div>
+</header>
+
+<section class="section-bg-light">
+  <h3>خدماتنا</h3>
+  <div class="services">
+    <div class="service" data-aos="fade-up">
+      <video autoplay muted loop>
+        <source src="https://www.pexels.com/video/blue-check-verification-5719191/download/?force=true" type="video/mp4">
+      </video>
+      <i class="fas fa-check-circle"></i>
+      <h4>توثيق الصفحات</h4>
+      <p>نساعدك تحصل على العلامة الزرقاء بسرعة وبأمان.</p>
+    </div>
+    <div class="service" data-aos="fade-up">
+      <video autoplay muted loop>
+        <source src="https://www.pexels.com/video/video-editing-and-creation-3183185/download/?force=true" type="video/mp4">
+      </video>
+      <i class="fas fa-video"></i>
+      <h4>فيديوهات وصور بالذكاء الاصطناعي</h4>
+      <p>محتوى عصري وجذاب بتقنية AI.</p>
+    </div>
+    <div class="service" data-aos="fade-up">
+      <video autoplay muted loop>
+        <source src="https://www.pexels.com/video/team-working-together-3184339/download/?force=true" type="video/mp4">
+      </video>
+      <i class="fas fa-users"></i>
+      <h4>زيادة تفاعل ومتابعين</h4>
+      <p>نرفع تواجدك على السوشيال ميديا ونزود التفاعل الطبيعي.</p>
+    </div>
+    <div class="service" data-aos="fade-up">
+      <video autoplay muted loop>
+        <source src="https://www.pexels.com/video/graphic-designing-on-computer-3184336/download/?force=true" type="video/mp4">
+      </video>
+      <i class="fas fa-paint-brush"></i>
+      <h4>تصميم جرافيك</h4>
+      <p>تصميمات إبداعية تصل للعميل بشكل مؤثر.</p>
+    </div>
+    <div class="service" data-aos="fade-up">
+      <video autoplay muted loop>
+        <source src="https://www.pexels.com/video/cyber-security-3194521/download/?force=true" type="video/mp4">
+      </video>
+      <i class="fas fa-shield-alt"></i>
+      <h4>أمن سيبراني</h4>
+      <p>حماية حساباتك وموقعك من الاختراقات.</p>
+    </div>
+    <div class="service" data-aos="fade-up">
+      <video autoplay muted loop>
+        <source src="https://www.pexels.com/video/web-development-3184338/download/?force=true" type="video/mp4">
+      </video>
+      <i class="fas fa-laptop-code"></i>
+      <h4>إنشاء ويب سايت</h4>
+      <p>مواقع احترافية سريعة الاستجابة لكل الأجهزة.</p>
+    </div>
+    <div class="service" data-aos="fade-up">
+      <video autoplay muted loop>
+        <source src="https://www.pexels.com/video/developing-mobile-applications-3184340/download/?force=true" type="video/mp4">
+      </video>
+      <i class="fas fa-mobile-alt"></i>
+      <h4>موبايل أبلكيشن</h4>
+      <p>تطبيقات ذكية وسهلة الاستخدام لعملائك.</p>
+    </div>
+    <div class="service" data-aos="fade-up">
+      <video autoplay muted loop>
+        <source src="https://www.pexels.com/video/team-managing-social-media-pages-3184342/download/?force=true" type="video/mp4">
+      </video>
+      <i class="fas fa-cogs"></i>
+      <h4>إدارة صفحات</h4>
+      <p>فريق متخصص يوميًا لإدارة المحتوى والردود.</p>
+    </div>
+    <div class="service" data-aos="fade-up">
+      <video autoplay muted loop>
+        <source src="https://www.pexels.com/video/media-buying-3184344/download/?force=true" type="video/mp4">
+      </video>
+      <i class="fas fa-bullhorn"></i>
+      <h4>ميديا باير</h4>
+      <p>إعلانات دقيقة تستهدف جمهورك الصحيح.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section-bg-light">
+  <h3>آراء عملائنا</h3>
+  <div class="testimonials">
+    <div class="testimonial" data-aos="fade-up">
+      <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="أحمد محمد">
+      <p>"خدمة ممتازة وسرعة في الرد 👌"</p>
+      <strong>- أحمد محمد</strong>
+    </div>
+    <div class="testimonial" data-aos="fade-up">
+      <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="سارة علي">
+      <p>"ساعدوني أزود متابعيني بشكل كبير ✨"</p>
+      <strong>- سارة علي</strong>
+    </div>
+    <div class="testimonial" data-aos="fade-up">
+      <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="محمود سمير">
+      <p>"تصميمات رائعة وحملات إعلانية فعالة 🎯"</p>
+      <strong>- محمود سمير</strong>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h3>تواصل معنا</h3>
+  <p>📞 +201092064178</p>
+  <p>💬 راسلنا على <a href="https://wa.me/201092064178" target="_blank">واتساب مباشر</a></p>
+</section>
+
+<footer>
+  <p>© 2025 ARWA ELREIDY - Digital Marketing. جميع الحقوق محفوظة.</p>
+</footer>
+
+<a href="https://wa.me/201092064178" target="_blank" class="whatsapp-btn">💬</a>
+<button id="chatbot-btn">🤖</button>
+<div id="chatbot">
+  <header>خدمة العملاء</header>
+  <div id="chatbot-messages"></div>
+  <input type="text" id="chatbot-input" placeholder="اكتب رسالتك...">
+</div>
+<button class="theme-btn" id="theme-btn">تغيير الثيم</button>
+
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({duration:800,easing:'ease-in-out',once:true});
+
+const botBtn = document.getElementById("chatbot-btn");
+const botWindow = document.getElementById("chatbot");
+const botMessages = document.getElementById("chatbot-messages");
+const botInput = document.getElementById("chatbot-input");
+botBtn.onclick = () => botWindow.style.display = (botWindow.style.display === "flex" ? "none" : "flex");
+botInput.addEventListener("keypress", function(e){
+  if(e.key==="Enter" && this.value.trim()!==""){
+    let msg=document.createElement("div"); msg.textContent="👤: "+this.value; botMessages.appendChild(msg);
+    let reply=document.createElement("div"); reply.textContent="🤖: شكراً لتواصلك! فريق ARWA ELREIDY هيتابع معاك فوراً."; botMessages.appendChild(reply);
+    this.value=""; botMessages.scrollTop=botMessages.scrollHeight;
+  }
+});
+
+const themeBtn = document.getElementById("theme-btn");
+themeBtn.onclick = () => document.body.classList.toggle("light-theme");
+</script>
+</body>
+</html>
